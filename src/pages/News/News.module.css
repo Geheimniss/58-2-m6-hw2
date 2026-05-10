@@ -1,0 +1,32 @@
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.newsCard {
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 8px;
+    background: #fdfdfd;
+}
+
+.pagination {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.pageLink,
+.activePage {
+    padding: 8px 12px;
+    border: 1px solid #2563eb;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.activePage {
+    background: #2563eb;
+    color: white;
+}

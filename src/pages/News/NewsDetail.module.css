@@ -1,0 +1,75 @@
+.detailContainer {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #504d4d;
+}
+
+.backBtn {
+    background: none;
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 24px;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+.backBtn:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.title {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    color: #111;
+}
+
+.body {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    padding-bottom: 40px;
+    border-bottom: 2px solid #f0f0f0;
+    white-space: pre-line;
+}
+
+.commentsSection {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.commentsSection h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.comment {
+    background-color: #f9f9f9;
+    padding: 16px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.commentAuthor {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #2563eb;
+    font-size: 0.9rem;
+    text-transform: capitalize;
+}
+
+.commentText {
+    margin: 0;
+    color: #555;
+}
